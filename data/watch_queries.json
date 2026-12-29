@@ -1,0 +1,22 @@
+[
+  {
+    "label": "Frontend Agent Skills",
+    "query": "frontend design skill OR agent-skills UI stars:>50",
+    "target_category": "agent-skills"
+  },
+  {
+    "label": "UI Component Systems",
+    "query": "shadcn OR radix UI components tailwind stars:>300 pushed:>2025-06-01",
+    "target_category": "ui-components"
+  },
+  {
+    "label": "Web Motion & 3D",
+    "query": "web animation OR webgpu shader react three stars:>300 pushed:>2025-06-01",
+    "target_category": "motion-animation"
+  },
+  {
+    "label": "Design-to-Code & Figma MCP",
+    "query": "figma mcp OR design to code frontend stars:>150 pushed:>2025-06-01",
+    "target_category": "figma-design2code"
+  }
+]

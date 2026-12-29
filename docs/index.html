@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Awesome Frontend Design Skills — 前端设计 Skills 与项目全景索引</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- 左侧固定导航目录 -->
+    <aside class="sidebar" id="sidebar" aria-label="前端设计分类导航">
+      <div class="sidebar-head">
+        <a class="brand" href="#top" id="resetHome">
+          <span class="brand-mark" aria-hidden="true">FE</span>
+          <span class="brand-text">
+            <strong>Frontend Design Skills</strong>
+            <small>12 大方向全景索引库</small>
+          </span>
+        </a>
+        <button class="mobile-close" id="closeSidebar" aria-label="关闭分类导航">✕</button>
+      </div>
+
+      <div class="sidebar-section-label">目录导航</div>
+      <nav class="cat-nav" id="catNav"></nav>
+
+      <div class="sidebar-footer">
+        <a class="side-link" id="repoLink" href="https://github.com/RosenFFF/awesome-frontend-design-skills" target="_blank" rel="noopener">GitHub 仓库源码</a>
+        <a class="side-link" id="submitLink" href="https://github.com/RosenFFF/awesome-frontend-design-skills/issues/new/choose" target="_blank" rel="noopener">+ 提交新 Skill / 扩充留空</a>
+        <div class="sync-stamp" id="syncStamp">自动每周同步</div>
+      </div>
+    </aside>
+
+    <!-- 主工作区 -->
+    <main class="workspace" id="top">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="menu-btn" id="openSidebar" aria-label="打开分类导航">☰ 分类</button>
+          <div class="search-wrap">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input type="search" id="searchInput" placeholder="搜索 Skill、组件库、作者、标签或命令（按 / 聚焦）..." autocomplete="off" />
+            <kbd class="kbd">/</kbd>
+          </div>
+        </div>
+        <div class="topbar-controls">
+          <select id="typeFilter" aria-label="按资源类型筛选">
+            <option value="all">全部类型</option>
+          </select>
+          <select id="levelFilter" aria-label="按推荐度筛选">
+            <option value="all">全部推荐度</option>
+            <option value="必看核心">必看核心</option>
+            <option value="强烈推荐">强烈推荐</option>
+            <option value="前沿追踪">前沿追踪</option>
+            <option value="进阶扩展">进阶扩展</option>
+          </select>
+          <select id="sortSelect" aria-label="排序方式">
+            <option value="default">综合推荐序</option>
+            <option value="stars">Stars 最高</option>
+            <option value="recent">最近更新</option>
+            <option value="name">名称 A–Z</option>
+          </select>
+          <div class="view-switch" role="tablist" aria-label="视图切换">
+            <button class="view-btn active" data-view="table" role="tab" aria-selected="true">索引表</button>
+            <button class="view-btn" data-view="cards" role="tab" aria-selected="false">卡片</button>
+            <button class="view-btn" data-view="visual" role="tab" aria-selected="false">全景图谱</button>
+          </div>
+        </div>
+      </header>
+
+      <!-- 顶部简明头部与核心指标 -->
+      <section class="hero-strip">
+        <div class="hero-copy">
+          <h1>前端设计 Skills 与项目全景索引</h1>
+          <p id="heroSubtitle">系统收集全网与 GitHub 前端设计 12 大核心方向的 AI Agent Skills、设计系统、无头组件库、动效、3D/Shader、数据可视化与工程审计工具。</p>
+        </div>
+        <div class="metric-row" id="metricRow"></div>
+      </section>
+
+      <!-- 可视化分类条形分布栏（点击任意条形直达分类） -->
+      <section class="viz-bar-panel" aria-label="12大方向分布可视化">
+        <div class="panel-head">
+          <h2>12 大方向收录与热度分布</h2>
+          <div class="panel-actions">
+            <button class="chip-toggle active" data-chart-mode="count">按收录数量</button>
+            <button class="chip-toggle" data-chart-mode="stars">按 Stars 热度</button>
+          </div>
+        </div>
+        <div class="bar-grid" id="barGrid"></div>
+      </section>
+
+      <!-- 当前选中分类的深度综述、实操路线与留空追踪抽屉 -->
+      <section class="cat-brief" id="catBrief" hidden>
+        <div class="cat-brief-head">
+          <div>
+            <h2 id="briefTitle"></h2>
+            <p id="briefSummary"></p>
+          </div>
+          <div class="brief-head-actions">
+            <a id="briefDocLink" class="btn-outline" href="#" target="_blank" rel="noopener">阅读完整 Markdown 专题</a>
+            <button id="clearCatBtn" class="btn-ghost">返回全部</button>
+          </div>
+        </div>
+        <div class="brief-grid">
+          <div class="brief-card">
+            <h3>实操落地步骤</h3>
+            <ol id="briefSteps" class="step-list"></ol>
+          </div>
+          <div class="brief-card">
+            <h3>未来更新留空追踪槽位</h3>
+            <ul id="briefWatchlist" class="watch-list"></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 结果状态条 -->
+      <div class="result-bar">
+        <span id="resultCount">正在加载数据...</span>
+        <button id="resetFiltersBtn" class="text-btn" hidden>清除全部筛选</button>
+      </div>
+
+      <!-- 主内容区（索引表 / 卡片 / 全景图谱） -->
+      <section id="mainContent" class="main-content"></section>
+
+      <!-- 未来留空更新槽位区 -->
+      <section class="roadmap-panel" id="roadmapPanel">
+        <div class="panel-head">
+          <div>
+            <h2>未来更新留空槽位与每周自动同步</h2>
+            <p class="panel-sub">GitHub Actions 每周一 10:00 (UTC+8) 自动刷新全部开源项目 Stars 与活跃度，并巡检新晋高星项目入池。</p>
+          </div>
+          <a class="btn-primary" id="backlogLink" href="https://github.com/RosenFFF/awesome-frontend-design-skills/blob/main/BACKLOG.md" target="_blank" rel="noopener">查看完整 BACKLOG 与录入模板</a>
+        </div>
+        <div class="slot-grid" id="slotGrid"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- 详情抽屉弹窗 -->
+  <div class="modal-backdrop" id="detailModal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <div>
+          <span class="badge-type" id="modalType"></span>
+          <h3 id="modalTitle"></h3>
+        </div>
+        <button class="modal-close" id="closeModal" aria-label="关闭详情">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

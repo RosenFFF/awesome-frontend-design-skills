@@ -1,0 +1,22 @@
+{
+  "repo_key": "frontend",
+  "owner": "RosenFFF",
+  "repo_name": "awesome-frontend-design-skills",
+  "repo_url": "https://github.com/RosenFFF/awesome-frontend-design-skills",
+  "pages_url": "https://rosenfff.github.io/awesome-frontend-design-skills/",
+  "title": "Awesome Frontend Design Skills & Projects",
+  "subtitle": "全网最全面的前端设计 AI Agent Skills、设计系统、UI 组件库、动效、3D/Shader、可视化与工程审计全景索引库",
+  "tagline": "覆盖 12 大前端设计核心方向 · 240+ 精选实测项目与 Skills · 交互式可视化门户 · 每周定时自动更新",
+  "github_description": "全网最全面的前端设计 AI Agent Skills、设计系统、UI 组件库、动效、3D/Shader、可视化与性能审计全景知识库（含交互式可视化门户与定时自动更新）",
+  "topics": [
+    "frontend-design",
+    "agent-skills",
+    "design-systems",
+    "ui-components",
+    "tailwindcss",
+    "web-animation",
+    "awesome-list",
+    "visualization"
+  ],
+  "overview_mermaid": "flowchart TB\n    Root[\"前端设计 Skills 与项目全景图\"]\n    Root --> L1[\"AI Agent 设计能力层\"]\n    Root --> L2[\"视觉系统与组件原语层\"]\n    Root --> L3[\"动效、图形与跨端体验层\"]\n    Root --> L4[\"协作、审计与质量工程层\"]\n\n    L1 --> C1[\"01 AI Agent Frontend Skills\"]\n    L1 --> C8[\"08 Figma & Design-to-Code\"]\n\n    L2 --> C2[\"02 设计系统与 Design Tokens\"]\n    L2 --> C3[\"03 现代 UI 组件库与无头原语\"]\n    L2 --> C4[\"04 CSS / Tailwind / 排版色彩\"]\n    L2 --> C12[\"12 开源图标与设计灵感库\"]\n\n    L3 --> C5[\"05 动效、手势与页面转场\"]\n    L3 --> C6[\"06 3D / WebGL / Shader 编程\"]\n    L3 --> C7[\"07 数据可视化与无限画布\"]\n    L3 --> C11[\"11 移动端 Web/PWA 与跨端 UI\"]\n\n    L4 --> C9[\"09 无障碍 a11y 与 UX 审计\"]\n    L4 --> C10[\"10 性能 CWV 与视觉回归测试\"]"
+}

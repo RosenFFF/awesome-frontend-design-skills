@@ -1,0 +1,41 @@
+{
+  "last_scan_at": "2026-12-29T02:55:11Z",
+  "reserved_slots": [
+    {
+      "slot_id": "FE-SLOT-01",
+      "category": "agent-skills",
+      "topic": "下一代 SKILL.md / MCP App 交互式前端组件生成 Skill",
+      "status": "待补充",
+      "notes": "持续追踪 skills.sh 与开源社区新增高星前端设计 Skill"
+    },
+    {
+      "slot_id": "FE-SLOT-02",
+      "category": "css-tailwind-typography",
+      "topic": "CSS Anchor Positioning / Scroll-Driven Animations 生产实践库",
+      "status": "待补充",
+      "notes": "跟进浏览器全平台兼容后的原生无 JS 动效方案"
+    },
+    {
+      "slot_id": "FE-SLOT-03",
+      "category": "3d-webgl-shaders",
+      "topic": "WebGPU TSL (Three.js Shading Language) 视觉特效合集",
+      "status": "待补充",
+      "notes": "预留 WebGPU 普及后的新一代着色器工程模板"
+    },
+    {
+      "slot_id": "FE-SLOT-04",
+      "category": "figma-design2code",
+      "topic": "多模态设计系统自动化同步与视觉 Diff 闭环 Agent",
+      "status": "待补充",
+      "notes": "持续收录 Figma / Penpot 双向代码同步新工具"
+    },
+    {
+      "slot_id": "FE-SLOT-05",
+      "category": "a11y-ux-audit",
+      "topic": "AI 界面交互模式库 (Generative UI / Agentic UX Patterns)",
+      "status": "待补充",
+      "notes": "预留对话式/多智能体协同界面设计规范专栏"
+    }
+  ],
+  "auto_discovered": []
+}
