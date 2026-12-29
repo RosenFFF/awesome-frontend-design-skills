@@ -2,9 +2,9 @@
 
 > 全网最全面的前端设计 AI Agent Skills、设计系统、UI 组件库、动效、3D/Shader、可视化与工程审计全景索引库
 
-[![Interactive Portal](https://img.shields.io/badge/🌐_在线交互式可视化门户-GitHub_Pages-1B4DFF?style=for-the-badge)](https://rosenfff.github.io/awesome-frontend-design-skills/) [![Items](https://img.shields.io/badge/精选收录-246_条-0D9488?style=for-the-badge)](#完整分类索引表) [![Stars](https://img.shields.io/badge/覆盖_GitHub_Stars-5,300,023-D97706?style=for-the-badge)](INDEX.md) [![Auto Update](https://img.shields.io/github/actions/workflow/status/RosenFFF/awesome-frontend-design-skills/scheduled-update.yml?style=for-the-badge&label=定时自动更新)](https://github.com/RosenFFF/awesome-frontend-design-skills/actions/workflows/scheduled-update.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-475569?style=for-the-badge)](LICENSE)
+[![Interactive Portal](https://img.shields.io/badge/🌐_在线交互式可视化门户-GitHub_Pages-1B4DFF?style=for-the-badge)](https://rosenfff.github.io/awesome-frontend-design-skills/) [![Items](https://img.shields.io/badge/精选收录-249_条-0D9488?style=for-the-badge)](#完整分类索引表) [![Stars](https://img.shields.io/badge/覆盖_GitHub_Stars-5,314,522-D97706?style=for-the-badge)](INDEX.md) [![Auto Update](https://img.shields.io/github/actions/workflow/status/RosenFFF/awesome-frontend-design-skills/scheduled-update.yml?style=for-the-badge&label=定时自动更新)](https://github.com/RosenFFF/awesome-frontend-design-skills/actions/workflows/scheduled-update.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-475569?style=for-the-badge)](LICENSE)
 
-**最后同步日期**：`2026-12-29` ｜ **GitHub 已核验开源项目**：`216` 个 ｜ **未来追踪留空槽位**：`82` 个 ｜ **自动更新频率**：每周一 10:00 (UTC+8) 自动同步
+**最后同步日期**：`2026-12-29` ｜ **GitHub 已核验开源项目**：`219` 个 ｜ **未来追踪留空槽位**：`82` 个 ｜ **自动更新频率**：每周一 10:00 (UTC+8) 自动同步
 
 ## 🌐 快速入口
 
@@ -46,9 +46,9 @@ flowchart TB
 | :-: | :--- | :-: | :-: | :--- | :-: | :-: |
 | 01 | [**AI Agent 前端设计 Skills 生态**](#cat-01-agent-skills) | **22** | ⭐ 1299.2k | 系统梳理 2025–2026 年围绕 SKILL.md 开放标准与 npx skills 分发体系构建的 AI Coding Agent 前端设计 Skills 生态，覆盖大… | [专题指南 →](categories/01-agent-skills.md) | 7 项 |
 | 02 | [**设计系统与 Design Tokens**](#cat-02-design-systems) | **21** | ⭐ 213.5k | 系统梳理企业级开源设计系统、W3C DTCG 2025.10 Design Tokens 国际标准、跨端 Token 编译与 Figma 同步工具链、现代无障碍色彩基元，以及… | [专题指南 →](categories/02-design-systems.md) | 7 项 |
-| 03 | [**现代 UI 组件库与无头原语**](#cat-03-ui-components) | **21** | ⭐ 402.1k | 全面梳理 2025–2026 年现代前端 UI 组件库与无头原语生态全景，涵盖 React、Vue 3、Svelte 5 及框架无关的 22 个标杆项目。核心呈现三大范式演进… | [专题指南 →](categories/03-ui-components.md) | 7 项 |
+| 03 | [**现代 UI 组件库与无头原语**](#cat-03-ui-components) | **22** | ⭐ 409.2k | 全面梳理 2025–2026 年现代前端 UI 组件库与无头原语生态全景，涵盖 React、Vue 3、Svelte 5 及框架无关的 22 个标杆项目。核心呈现三大范式演进… | [专题指南 →](categories/03-ui-components.md) | 7 项 |
 | 04 | [**现代 CSS、Tailwind、排版与色彩系统**](#cat-04-css-tailwind-typography) | **20** | ⭐ 196.3k | 全面覆盖 2025-2026 现代前端样式工程四大核心支柱：以 Tailwind CSS v4（Oxide 引擎与 CSS-first `@theme` 配置）及变体工程为代… | [专题指南 →](categories/04-css-tailwind-typography.md) | 7 项 |
-| 05 | [**Web 动效、微交互、手势与页面转场**](#cat-05-motion-animation) | **22** | ⭐ 345.8k | 全面覆盖现代 Web 动效引擎、平滑滚动、手势拖拽、矢量交互状态机、高质感微交互原语、原生 View Transitions 页面转场以及缓动与弹簧曲线调试工具，助力设计工程… | [专题指南 →](categories/05-motion-animation.md) | 6 项 |
+| 05 | [**Web 动效、微交互、手势与页面转场**](#cat-05-motion-animation) | **24** | ⭐ 353.2k | 全面覆盖现代 Web 动效引擎、平滑滚动、手势拖拽、矢量交互状态机、高质感微交互原语、原生 View Transitions 页面转场以及缓动与弹簧曲线调试工具，助力设计工程… | [专题指南 →](categories/05-motion-animation.md) | 6 项 |
 | 06 | [**3D、WebGL、WebGPU 与创意 Shader 编程**](#cat-06-3d-webgl-shaders) | **20** | ⭐ 322.9k | 聚焦现代前端实时图形渲染全栈生态，系统梳理从 Three.js、Babylon.js、PlayCanvas 等 WebGL/WebGPU 核心引擎，到 R3F/drei、Tr… | [专题指南 →](categories/06-3d-webgl-shaders.md) | 6 项 |
 | 07 | [**数据可视化、图表与无限画布引擎**](#cat-07-dataviz-diagrams) | **21** | ⭐ 751.6k | 全面覆盖现代前端数据可视化、声明式统计图表、Diagram-as-Code 文本出图、结构化节点编排、自由无限画布白板以及 WebGL/WebGPU 大规模图网络与地理空间引… | [专题指南 →](categories/07-dataviz-diagrams.md) | 7 项 |
 | 08 | [**Figma 协作、Design-to-Code 与 AI UI 生成**](#cat-08-figma-design2code) | **20** | ⭐ 381.0k | 全面梳理 2025-2026 设计稿转代码与 AI 前端视觉协作全链路工具：涵盖 Figma MCP / Code Connect 设计上下文桥接、Storybook / C… | [专题指南 →](categories/08-figma-design2code.md) | 7 项 |
@@ -148,7 +148,7 @@ flowchart TB
 
 <a id="cat-03-ui-components"></a>
 
-### 03. 现代 UI 组件库与无头原语（21 条）
+### 03. 现代 UI 组件库与无头原语（22 条）
 
 > 全面梳理 2025–2026 年现代前端 UI 组件库与无头原语生态全景，涵盖 React、Vue 3、Svelte 5 及框架无关的 22 个标杆项目。核心呈现三大范式演进：底层无头原语由 Radix UI 单核演进为 Base UI、React Aria、Ark UI、Reka UI 与 Bits UI 多极格局（shadcn/ui 已于 2026 年将 Base UI 设为默认底座）；分发模式全面转向源码所有权、开放 Registry 与 MCP AI 协同；视觉层形成全功能企业库、Tailwind v4 零运行时 CSS 库与高审美动效组件集三足鼎立的工程选型体系。 ｜ 📖 [阅读本分类深度综述、实操路线与 Mermaid 图谱 →](categories/03-ui-components.md)
 
@@ -168,6 +168,7 @@ flowchart TB
 | [**Element Plus**](https://element-plus.org) | Vue 3 生态组件库与无头体系 | `Framework` | 强烈推荐 | ⭐ 27.9k | Element UI 的官方 Vue 3 继任者，由社区长期维护的企业级桌面端组件库，主打极高的业务覆盖率、成熟规范与超大规模团队协作稳定性。 |
 | [**Magic UI**](https://magicui.design) | 高审美动效与设计工程组件集 | `Design System` | 强烈推荐 | ⭐ 24.6k | 面向设计工程师的开源 React 动效组件库，基于 TypeScript、Tailwind CSS 与 Motion 构建，是打造现代科技产品官网与交互展示页的头部组件集。 |
 | [**Naive UI**](https://www.naiveui.com) | Vue 3 生态组件库与无头体系 | `Framework` | 强烈推荐 | ⭐ 18.7k | 面向 Vue 3 的高性能、TypeScript 原生组件库，提供 90+ 完整组件与高度可编程的主题定制引擎，兼顾现代轻盈审美与复杂业务场景开发效率。 |
+| [**Liquid Glass React**](https://github.com/rdev/liquid-glass-react) | Apple 液态玻璃质感组件 | `GitHub Repo` | 强烈推荐 | ⭐ 7.09k | 复刻 Apple Liquid Glass（液态玻璃）光学折射与边缘弯曲质感的 React 组件库，支持动态透镜畸变、色散高光、模糊度与弹性交互参数调节。 |
 | [**Ark UI**](https://ark-ui.com) | 跨框架与多端无头原语 | `Framework` | 强烈推荐 | ⭐ 5.52k | 由 Chakra 团队打造的跨框架无头 UI 组件库，基于有限状态机引擎 Zag.js 构建，适合多技术栈组织统一跨前端框架的交互规范与设计系统底座。 |
 | [**Bits UI (Svelte 5 无头原语)**](https://www.bits-ui.com) | 跨框架与多端无头原语 | `Framework` | 强烈推荐 | ⭐ 3.73k | Svelte 5 生态主力无样式无障碍组件库，以声明式组件 API 提供完整键盘交互与 WAI-ARIA 支持，是构建现代 Svelte 设计系统的首选原语底座。 |
 | [**Aceternity UI**](https://ui.aceternity.com) | 高审美动效与设计工程组件集 | `Platform` | 强烈推荐 | — | 高视觉冲击力的 React 动效组件平台，专为追求差异化品牌视觉的落地页、AI 产品展示与作品集提供开箱即复制的交互特效与背景组件。 |
@@ -231,7 +232,7 @@ flowchart TB
 
 <a id="cat-05-motion-animation"></a>
 
-### 05. Web 动效、微交互、手势与页面转场（22 条）
+### 05. Web 动效、微交互、手势与页面转场（24 条）
 
 > 全面覆盖现代 Web 动效引擎、平滑滚动、手势拖拽、矢量交互状态机、高质感微交互原语、原生 View Transitions 页面转场以及缓动与弹簧曲线调试工具，助力设计工程师打造 60fps 丝滑且克制的界面体验。 ｜ 📖 [阅读本分类深度综述、实操路线与 Mermaid 图谱 →](categories/05-motion-animation.md)
 
@@ -243,6 +244,7 @@ flowchart TB
 | [**Sonner**](https://github.com/emilkowalski/sonner) | 高质感微交互与 UI 原语 | `GitHub Repo` | 必看核心 | ⭐ 13.8k | 高度打磨的现代 React Toast 通知组件库，兼具堆叠动效、滑动手势关闭与 Promise 状态联动，已成为现代 SaaS 界面默认标配。 |
 | [**cmdk**](https://github.com/dip/cmdk) | 高质感微交互与 UI 原语 | `GitHub Repo` | 必看核心 | ⭐ 13.5k | 专为现代效率型 Web 应用打造的极速无样式命令面板（Command Palette）React 组件，兼具无障碍合规与丝滑键盘体验。 |
 | [**Easings.net**](https://easings.net/) | 缓动曲线与弹簧调试工具 | `Tool` | 必看核心 | ⭐ 8.75k | 经典的 Web 缓动函数可视化速查表与开源参考工具，是选型自然加减速曲线、告别机械线性过渡的第一站。 |
+| [**bezier-easing**](https://github.com/gre/bezier-easing) | 三次贝塞尔缓动曲线引擎 | `GitHub Repo` | 必看核心 | ⭐ 1.80k | 轻量高性能的三次贝塞尔曲线（Cubic Bézier）缓动计算库，将 CSS transition-timing-function 同款控制点精确复现到 JavaScript / Canvas / WebGL 动画中。 |
 | [**View Transition API (MDN Web Docs)**](https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API) | 浏览器原生转场与框架集成 | `Guide` | 必看核心 | — | W3C 与 MDN 官方权威参考文档，系统涵盖浏览器原生 SPA/MPA 页面转场、共享元素形变与伪元素树定制标准。 |
 | [**Anime.js**](https://github.com/juliangarnier/anime) | 通用动画引擎 | `Framework` | 强烈推荐 | ⭐ 76.7k | 轻量优雅的 JavaScript 动画引擎，v4/v5 全面迈向现代 ES 模块架构与 WebGPU/3D 场景适配，兼顾极小体积与强大交错编排能力。 |
 | [**Lenis**](https://github.com/darkroomengineering/lenis) | 平滑滚动与手势拖拽 | `GitHub Repo` | 强烈推荐 | ⭐ 18.1k | 业界口碑最佳的轻量级高性能平滑滚动引擎，保留原生滚动语义的同时提供细腻的阻尼惯性体验，完美协同 ScrollTrigger 与 WebGL。 |
@@ -250,6 +252,7 @@ flowchart TB
 | [**Pragmatic drag and drop**](https://github.com/atlassian/pragmatic-drag-and-drop) | 平滑滚动与手势拖拽 | `Framework` | 强烈推荐 | ⭐ 12.8k | Atlassian 开源的超轻量、无框架且面向大规模生产场景的拖拽工具链，依托原生 HTML5 DnD 实现高性能虚拟列表与复杂树形拖拽。 |
 | [**Vaul**](https://github.com/emilkowalski/vaul) | 高质感微交互与 UI 原语 | `GitHub Repo` | 强烈推荐 | ⭐ 8.90k | 面向 React 的无样式手势抽屉组件，专注将原生 iOS 级跟手阻尼拖拽与底部弹窗交互质感带入 Web 与移动端网页。 |
 | [**Motion Primitives**](https://github.com/ibelick/motion-primitives) | 高质感微交互与 UI 原语 | `Design System` | 强烈推荐 | ⭐ 7.36k | 基于 Motion 与 Tailwind CSS 的开源高质感微交互组件套件，帮助前端工程师快速落地精致、克制且可深度定制的界面动效。 |
+| [**Animate UI**](https://github.com/imskyleen/animate-ui) | 微交互动效组件库 | `GitHub Repo` | 强烈推荐 | ⭐ 5.61k | 基于 React、TypeScript、Tailwind CSS、Motion 与 Radix/Base 原语构建的开源全动效 UI 组件集合，支持通过 shadcn CLI 按需拷贝源码到项目。 |
 | [**Rive Web & React Runtime**](https://rive.app/docs) | 矢量动效与交互状态机 | `Platform` | 强烈推荐 | ⭐ 1.08k | 以可视化状态机为核心的实时交互式矢量动画平台与 WebAssembly 运行时，非常适合复杂拟人角色、交互引导页与高质感产品插画。 |
 | [**dotLottie Web**](https://github.com/LottieFiles/dotlottie-web) | 矢量动效与交互状态机 | `Framework` | 强烈推荐 | ⭐ 992 | LottieFiles 官方推出的新一代 WASM/Canvas 矢量动画运行时，全面支持 `.lottie` 压缩容器格式与高性能多动画并发播放。 |
 | [**Cubic-Bezier.com**](https://cubic-bezier.com/) | 缓动曲线与弹簧调试工具 | `Tool` | 强烈推荐 | — | 直观高效的交互式 CSS `cubic-bezier()` 可视化调参器与对比实验室，适合快速微调按钮反馈、弹窗展开与抽屉收起节奏。 |

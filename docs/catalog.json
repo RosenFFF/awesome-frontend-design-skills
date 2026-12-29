@@ -24,12 +24,12 @@
   "catalog": {
     "repo_key": "frontend",
     "updated_at": "2026-12-29",
-    "updated_at_iso": "2026-12-29T02:55:11Z",
+    "updated_at_iso": "2026-12-29T08:36:39Z",
     "stats": {
       "total_categories": 12,
-      "total_items": 246,
-      "verified_github_items": 216,
-      "total_stars": 5300023,
+      "total_items": 249,
+      "verified_github_items": 219,
+      "total_stars": 5314522,
       "future_watchlist_slots": 82,
       "pending_candidates": 0
     },
@@ -1382,8 +1382,8 @@
           "关注 React 19.2+ 新特性 (Activity、View Transitions API) 在 Mantine、React Aria 与动效组件库中的生产级融合",
           "定时巡检关键检索词：base-ui shadcn default、react-aria spectrum 2、tailwind v4 component library、ui registry mcp server"
         ],
-        "item_count": 21,
-        "total_stars": 402115,
+        "item_count": 22,
+        "total_stars": 409202,
         "items": [
           {
             "id": "ui-components-10",
@@ -1806,6 +1806,36 @@
             "language": "TypeScript",
             "license": "MIT",
             "pushed_at": "2026-11-14",
+            "archived": false,
+            "github_verified": true
+          },
+          {
+            "id": "ui-components-22",
+            "name": "Liquid Glass React",
+            "url": "https://github.com/rdev/liquid-glass-react",
+            "github_repo": "rdev/liquid-glass-react",
+            "category_id": "ui-components",
+            "category_title": "现代 UI 组件库与无头原语",
+            "subcategory": "Apple 液态玻璃质感组件",
+            "resource_type": "GitHub Repo",
+            "summary": "复刻 Apple Liquid Glass（液态玻璃）光学折射与边缘弯曲质感的 React 组件库，支持动态透镜畸变、色散高光、模糊度与弹性交互参数调节。",
+            "highlights": "透镜边缘自然弯折背景与文字，一行组件即可为卡片、导航栏与悬浮按钮赋予 Apple 级液态玻璃光学质感。",
+            "tags": [
+              "React",
+              "Liquid Glass",
+              "Apple UI",
+              "Shader/SVG Filter",
+              "Glassmorphism"
+            ],
+            "author_or_org": "rdev",
+            "year_or_status": "2025",
+            "install_or_usage": "npm install liquid-glass-react",
+            "recommended_level": "强烈推荐",
+            "stars": 7087,
+            "forks": 470,
+            "language": "TypeScript",
+            "license": "MIT",
+            "pushed_at": "2025-06-13",
             "archived": false,
             "github_verified": true
           },
@@ -2663,8 +2693,8 @@
           "【AI 动效开发与 MCP 工具链】追踪 `npx motion-ai`、Easing Wizard MCP Server 等面向 AI 编程助手的动效参数调优、缓动审计与可中断动画代码生成能力。",
           "【实时图形与 WebGPU 动效】跟进 Anime.js v5、Rive Data Binding / WebGL2 渲染器以及 React Three Fiber 与手势/弹簧库在 WebGPU 时代的融合实践。"
         ],
-        "item_count": 22,
-        "total_stars": 345774,
+        "item_count": 24,
+        "total_stars": 353186,
         "items": [
           {
             "id": "motion-animation-01",
@@ -2842,6 +2872,36 @@
             "language": "CSS",
             "license": "GPL-3.0",
             "pushed_at": "2026-04-07",
+            "archived": false,
+            "github_verified": true
+          },
+          {
+            "id": "motion-animation-24",
+            "name": "bezier-easing",
+            "url": "https://github.com/gre/bezier-easing",
+            "github_repo": "gre/bezier-easing",
+            "category_id": "motion-animation",
+            "category_title": "Web 动效、微交互、手势与页面转场",
+            "subcategory": "三次贝塞尔缓动曲线引擎",
+            "resource_type": "GitHub Repo",
+            "summary": "轻量高性能的三次贝塞尔曲线（Cubic Bézier）缓动计算库，将 CSS transition-timing-function 同款控制点精确复现到 JavaScript / Canvas / WebGL 动画中。",
+            "highlights": "通过牛顿迭代与二分预采样实现极速求值，仅需调节两个控制点即可在 JS 帧动画中精准拿捏起步加速与收尾减速节奏。",
+            "tags": [
+              "Cubic Bezier",
+              "Easing",
+              "JavaScript",
+              "Animation Curve",
+              "Performance"
+            ],
+            "author_or_org": "gre",
+            "year_or_status": "2026",
+            "install_or_usage": "npm install bezier-easing",
+            "recommended_level": "必看核心",
+            "stars": 1800,
+            "forks": 136,
+            "language": "JavaScript",
+            "license": "MIT",
+            "pushed_at": "2026-12-19",
             "archived": false,
             "github_verified": true
           },
@@ -3050,6 +3110,36 @@
             "language": "TypeScript",
             "license": "MIT",
             "pushed_at": "2026-09-28",
+            "archived": false,
+            "github_verified": true
+          },
+          {
+            "id": "motion-animation-23",
+            "name": "Animate UI",
+            "url": "https://github.com/imskyleen/animate-ui",
+            "github_repo": "imskyleen/animate-ui",
+            "category_id": "motion-animation",
+            "category_title": "Web 动效、微交互、手势与页面转场",
+            "subcategory": "微交互动效组件库",
+            "resource_type": "GitHub Repo",
+            "summary": "基于 React、TypeScript、Tailwind CSS、Motion 与 Radix/Base 原语构建的开源全动效 UI 组件集合，支持通过 shadcn CLI 按需拷贝源码到项目。",
+            "highlights": "开关回弹、按钮等待完成态、动态图标、流畅展开面板等微交互开箱即用，源码完全可控且易于定制。",
+            "tags": [
+              "Animate UI",
+              "Motion",
+              "Tailwind CSS",
+              "shadcn CLI",
+              "Micro-interactions"
+            ],
+            "author_or_org": "imskyleen",
+            "year_or_status": "2026",
+            "install_or_usage": "npx shadcn@latest add @animate-ui/...",
+            "recommended_level": "强烈推荐",
+            "stars": 5612,
+            "forks": 327,
+            "language": "TypeScript",
+            "license": "NOASSERTION",
+            "pushed_at": "2026-12-21",
             "archived": false,
             "github_verified": true
           },

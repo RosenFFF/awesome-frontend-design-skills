@@ -4,6 +4,11 @@
 
 <!-- AUTO_LOG_ANCHOR -->
 
+## [2026-12-29] 增量精选补充
+
+- 新增 3 款高质感前端动效与组件库：Liquid Glass React (rdev/liquid-glass-react, ⭐7,087), Animate UI (imskyleen/animate-ui, ⭐5,612), bezier-easing (gre/bezier-easing, ⭐1,800)。
+
+
 ## [2026-12-29] v1.0.0 初始全景建库发布
 
 - 完成 12 大核心方向全网与 GitHub 深度调研建库，首批共收录 **246** 条精选资源。
